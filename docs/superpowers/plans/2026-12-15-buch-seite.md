@@ -1,7 +1,7 @@
 # Buch-Seite Implementation Plan
 
 **Goal:** Eine einzelne, statische Seite zum Buch „Geld in guten Händen“.
-**Architecture:** Eine `index.html` mit eingebettetem CSS und gezeichnetem Cover (Inline-SVG). Kein JavaScript, kein Build-Schritt.
+**Architecture:** Eine `index.html` mit eingebettetem CSS und dem Cover als Bilddatei. Kein JavaScript, kein Build-Schritt.
 **Tech Stack:** HTML, CSS, Python 3 (nur Standardbibliothek) für den Check.
 **Spec:** `docs/superpowers/specs/2026-12-15-buch-seite-design.md`
 **Ausführung:** direkt in einer Sitzung, auf dem Branch `feat/buch-seite`.
@@ -23,7 +23,7 @@
 
 ### Task 1: Seite
 
-**Files:** Create `index.html`, `.nojekyll`; Test `tests/check.py`
+**Files:** Create `index.html`, `images/cover.webp`, `.nojekyll`; Test `tests/check.py`
 
 - [ ] `tests/check.py` schreiben: Texte, Reihenfolge der Überschriften, Farben, keine fremden Adressen, kein Skript, `noindex`, Beschreibung
 - [ ] `python3 tests/check.py` schlägt fehl, weil `index.html` fehlt

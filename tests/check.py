@@ -66,13 +66,13 @@ def main():
     checks = {
         "Texte wortwörtlich und in Reihenfolge": page.blocks == spec_texts(),
         "Überschriften in richtiger Ordnung": [h[0] for h in page.headings] == ["h1", "h2", "h2"],
-        "nur Farben aus der Spec": used == COLORS and not re.search(r"rgba?\(|hsla?\(", html),
+        "nur Farben aus der Spec": used <= COLORS and not re.search(r"rgba?\(|hsla?\(", html),
         "keine fremden Adressen": not addresses,
         "kein Skript": "script" not in names,
         "noindex gesetzt": "noindex" in (metas.get("robots") or ""),
         "Beschreibung und Vorschautexte": all(metas.get(k) for k in ("description", "og:title", "og:description")),
         "Sprache Deutsch": any(t == "html" and a.get("lang") == "de" for t, a in page.tags),
-        "Cover mit Textbeschreibung": any(t == "svg" and a.get("role") == "img" and a.get("aria-label") for t, a in page.tags),
+        "Cover mit Textbeschreibung": any(t == "img" and a.get("alt") and (ROOT / a["src"]).is_file() for t, a in page.tags),
         "Schrift relativ eingebunden und vorhanden": bool(fonts) and all(not f.startswith("/") and (ROOT / f).is_file() for f in fonts),
         "Schriftlizenz vorhanden": (ROOT / "fonts/OFL.txt").is_file(),
     }

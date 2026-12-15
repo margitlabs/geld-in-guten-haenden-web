@@ -22,7 +22,6 @@
 :root {
   --weiss: #FFFFFF;
   --hellgelb: #FFF9D6;
-  --buchblau: #378ADD;
   --dunkelblau: #1F5FA8;
   --gelb: #F5C542;
   --text: #1F2933;
@@ -56,7 +55,7 @@ p:last-child { margin-bottom: 0; }
 }
 .untertitel { margin: 1.25rem 0 2rem; font-size: clamp(1.25rem, 1.1rem + .6vw, 1.5rem); line-height: 1.4; }
 .termin { padding-left: 1rem; border-left: 4px solid var(--gelb); font-weight: 600; }
-.cover { display: block; width: min(100%, 17rem); height: auto; margin: 0 auto; }
+.cover { display: block; width: min(100%, 17rem); height: auto; margin: 0 auto; border-radius: 6px; }
 
 section > div { max-width: 40rem; margin: 0 auto; }
 .gelb { background: var(--hellgelb); }
@@ -77,18 +76,7 @@ section > div { max-width: 40rem; margin: 0 auto; }
         <p class="untertitel">Wie du Finanzen ordnen und großzügig leben kannst</p>
         <p class="termin">Erscheint im Herbst 2027</p>
       </div>
-      <!-- Platzhalter, bis das echte Cover vom Verlag kommt -->
-      <svg class="cover" viewBox="0 0 300 400" role="img" aria-label="Blaues Buch mit dem Titel Geld in guten Händen, Platzhalter für das Cover" xmlns="http://www.w3.org/2000/svg">
-        <path d="M22 384 H288 V16 H296 V392 H30 Z" fill="#F5C542"/>
-        <rect x="8" y="8" width="280" height="376" rx="4" fill="#378ADD"/>
-        <path d="M12 8 H34 V384 H12 A4 4 0 0 1 8 380 V12 A4 4 0 0 1 12 8 Z" fill="#1F5FA8"/>
-        <rect x="58" y="76" width="206" height="164" fill="#FFFFFF"/>
-        <g fill="#1F5FA8" font-family="'Source Serif 4', Georgia, serif" font-weight="600" font-size="34">
-          <text x="78" y="128">Geld in</text>
-          <text x="78" y="170">guten</text>
-          <text x="78" y="212">Händen</text>
-        </g>
-      </svg>
+      <img class="cover" src="images/cover.webp" width="1024" height="1536" alt="Buchcover: Geld in guten Händen. Wie du Finanzen ordnen und großzügig leben kannst. Margit Lechner. Eine offene Hand fängt gelbe Münzen auf.">
     </div>
   </header>
 

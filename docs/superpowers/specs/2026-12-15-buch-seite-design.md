@@ -15,7 +15,7 @@ Eine erste, einfache Seite zum Buch. Wer den Titel hört und danach sucht, sieht
 
 ## Nicht Teil dieser Version
 
-- Newsletter-Formular, Töpfe-Check, Workshops, echtes Buchcover, Brand Guideline, Besucherstatistik, eigene Domain.
+- Newsletter-Formular, Töpfe-Check, Workshops, endgültiges Buchcover, Brand Guideline, Besucherstatistik, eigene Domain.
 
 ## Das darf nicht passieren
 
@@ -63,13 +63,13 @@ Einzige Ergänzung: „Das Buch“ als Überschrift des zweiten Abschnitts.
 | Was | Wert |
 |---|---|
 | Hintergrund | Weiß `#FFFFFF`, abwechselnd mit Hellgelb `#FFF9D6` |
-| Buchblau | `#378ADD`: Cover und Flächen, nicht für kleinen Text |
+| Buchblau | `#378ADD`: Symbol im Browser-Tab, später für Flächen, nicht für kleinen Text |
 | Dunkleres Blau | `#1F5FA8`: Links, Buttons, Überschriften |
 | Gelb | `#F5C542`: nur Akzente wie Linien, nie als Textfarbe |
 | Fließtext | Dunkelgrau `#1F2933`, Systemschrift ohne Serifen |
 | Überschriften | Source Serif 4 |
 
-**Cover:** blauer Buchblock mit dem Titel, direkt in der Seite gezeichnet, ohne Bilddatei. So lässt er sich später gegen das echte Cover tauschen.
+**Cover:** Margits Cover-Entwurf (`images/cover.webp`), ersetzt seit 15.12.2026 den gezeichneten Buchblock. Das endgültige Cover kommt mit dem Verlag und wird dann unter demselben Namen ausgetauscht.
 
 ## Technik
 
@@ -94,7 +94,7 @@ Bis diese Punkte erledigt sind, ist die Seite nur eine Vorschau: über den Link 
 
 - [ ] alle Texte wortwörtlich mit dieser Spec übereinstimmen
 - [ ] die Seite bei 375, 768 und 1280 Pixel Breite ohne seitliches Scrollen und ohne Überlappung lesbar ist
-- [ ] nur die Farben aus der Tabelle vorkommen (Abstufungen der Blautöne im Cover sind erlaubt)
+- [ ] nur die Farben aus der Tabelle vorkommen (das Cover-Bild ausgenommen)
 - [ ] Text einen Kontrast von mindestens 4,5:1 hat
 - [ ] die Seite keine fremden Server aufruft und keine Cookies setzt
 - [ ] Wohnort und Arbeitgeber nirgends vorkommen, auch nicht im Quelltext
