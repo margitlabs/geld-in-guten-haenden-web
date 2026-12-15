@@ -15,10 +15,12 @@ class Page(HTMLParser):
     def __init__(self):
         super().__init__()
         self.blocks, self.headings, self.tags = [], [], []
-        self.skip, self.open = 0, None
+        self.skip, self.open, self.body = 0, None, False
 
     def handle_starttag(self, tag, attrs):
         self.tags.append((tag, dict(attrs)))
+        if tag == "body":
+            self.body = True
         if tag in ("style", "svg", "title"):
             self.skip += 1
         elif tag in ("h1", "h2", "h3", "p"):
@@ -37,6 +39,8 @@ class Page(HTMLParser):
     def handle_data(self, data):
         if self.open and not self.skip:
             self.open[1] += data
+        elif self.body and not self.skip and data.strip():
+            self.blocks.append(" ".join(data.split()))
 
 
 def spec_texts():
@@ -61,12 +65,16 @@ def main():
     metas = {a.get("name") or a.get("property"): a.get("content") for t, a in page.tags if t == "meta"}
     fonts = re.findall(r"url\([\"']?([^\"')]+)", html)
     addresses = [u for u in re.findall(r"(?:https?:)?//[^\s\"'<>)]+", html) if "www.w3.org/" not in u]
-    used = {c.upper() for c in re.findall(r"#[0-9a-fA-F]{6}\b", html)}
+    css = "".join(re.findall(r"<style>(.*?)</style>", html, re.S))
+    used = {c.upper() for c in re.findall(r"#[0-9a-fA-F]{3,8}\b", html)}
+    # Farben stehen nur als Variablen in :root, überall sonst ist var(...) Pflicht.
+    direct = re.findall(r"(?:^|[\s;{])(?:color|background(?:-color)?|border(?:-\w+)*|fill|box-shadow)\s*:\s*([^;}]+)", css)
+    direct = [v for v in direct if "var(--" not in v and not re.fullmatch(r"[\d.]+(?:px|rem)", v.strip())]
 
     checks = {
         "Texte wortwörtlich und in Reihenfolge": page.blocks == spec_texts(),
         "Überschriften in richtiger Ordnung": [h[0] for h in page.headings] == ["h1", "h2", "h2"],
-        "nur Farben aus der Spec": used <= COLORS and not re.search(r"rgba?\(|hsla?\(", html),
+        "nur Farben aus der Spec": used <= COLORS and not direct and "style=" not in html,
         "keine fremden Adressen": not addresses,
         "kein Skript": "script" not in names,
         "noindex gesetzt": "noindex" in (metas.get("robots") or ""),
