@@ -28,7 +28,7 @@ Eine erste, einfache Seite zum Buch. Wer den Titel hört und danach sucht, sieht
 1. **Einstieg** (weiß): links Titel, Untertitel und „Erscheint im Herbst 2027“, rechts das Cover. Auf dem Handy steht das Cover unter dem Text.
 2. **Das Buch** (hellgelb): die zwei Absätze zum Buch.
 3. **Über mich** (weiß): die drei Absätze.
-4. **Kontakt** (hellgelb): „Schreib mir: xxx“.
+4. **Kontakt** (hellgelb): „Kontakt folgt bald“.
 
 ## Texte
 
@@ -54,7 +54,7 @@ Am meisten Freude macht es mir, Menschen dort weiterzuhelfen, wo sie gerade Müh
 
 Beim Lesen von Finanzratgebern und beim Zuhören bei Investoren ist mir etwas aufgefallen: Die Prinzipien, die wirklich tragen, kannte ich schon. Geduldig sparen. Nicht alles auf eine Karte setzen. Nicht mehr ausgeben, als hereinkommt. Großzügig sein. Das sind alte Prinzipien aus der Bibel, nur in neuer Sprache. Deshalb ist die Bibel die Grundlage meines Buchs.
 
-**Kontakt:** Schreib mir: xxx
+**Kontakt:** Kontakt folgt bald
 
 Einzige Ergänzung: „Das Buch“ als Überschrift des zweiten Abschnitts.
 
@@ -87,7 +87,7 @@ GitHub Pages aus dem Branch `main`, Adresse vorerst `margitlabs.github.io/geld-i
 
 Bis diese Punkte erledigt sind, ist die Seite nur eine Vorschau: über den Link erreichbar, aber mit `noindex`.
 
-- Echte Kontakt-E-Mail statt „xxx“, dann als anklickbarer Link.
+- Echte Kontakt-E-Mail statt „Kontakt folgt bald“, dann als anklickbarer Link.
 - Impressum und Datenschutzerklärung, fachlich geprüft.
 
 ## Fertig ist es, wenn
