@@ -25,19 +25,19 @@
 
 **Files:** Create `index.html`, `images/cover.webp`, `.nojekyll`; Test `tests/check.py`
 
-- [ ] `tests/check.py` schreiben: Texte, Reihenfolge der Überschriften, Farben, keine fremden Adressen, kein Skript, `noindex`, Beschreibung
-- [ ] `python3 tests/check.py` schlägt fehl, weil `index.html` fehlt
-- [ ] `index.html` bauen, Check läuft durch (außer Schrift)
+- [x] `tests/check.py` schreiben: Texte, Reihenfolge der Überschriften, Farben, keine fremden Adressen, kein Skript, `noindex`, Beschreibung
+- [x] `python3 tests/check.py` schlägt fehl, weil `index.html` fehlt
+- [x] `index.html` bauen, Check läuft durch (außer Schrift)
 
 ### Task 2: Schrift
 
 **Files:** Create `fonts/SourceSerif4-Semibold.woff2`, `fonts/OFL.txt`
 
-- [ ] Nach Margits Okay aus dem offiziellen Adobe-Repo laden
-- [ ] `python3 tests/check.py` läuft vollständig durch
+- [x] Nach Margits Okay aus dem offiziellen Adobe-Repo laden
+- [x] `python3 tests/check.py` läuft vollständig durch
 
 ### Task 3: Prüfung und Deploy
 
-- [ ] Browser bei 320, 375, 768 und 1280 px: kein seitliches Scrollen, keine Überlappung
-- [ ] Review des ganzen Branches
-- [ ] Nach Margits Okay: auf `main` bringen, GitHub Pages einschalten, Live-Adresse prüfen
+- [x] Browser bei 320, 375, 768 und 1280 px: kein seitliches Scrollen, keine Überlappung
+- [ ] Review des Pull Requests
+- [ ] Nach dem Review: Pull Request mergen, GitHub Pages einschalten, Live-Adresse prüfen
